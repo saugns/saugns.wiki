@@ -41,8 +41,12 @@ Addition of Linux ALSA support (2013), and some quick
 experimentation with redesigns in mind.
 
 ### 2017-2019
-Extensive clean-up (Nov. 2017 to Jan. 2019),
-improving portability, fixing bugs, restructuring code,
-and also adding more wavetypes.
+Extensive clean-up from Nov. 2017 to Feb. 2019,
+improving portability, fixing bugs, improving output quality,
+and restructuring code. Some minor changes and additions to
+the script language, including adding a few more wavetypes.
 
-Project renamed to saugns and the language to SAU.
+The result is a compromise between the old design and experiments,
+with a view to further changes.
+
+In Jan. 2019, project renamed to saugns and the language to SAU.
