@@ -22,31 +22,51 @@ since the project was resumed in late 2017.
 
 ## History
 ### 2011-2012
-The program was originally developed in 2011-2012. Intended
-to be both lightweight and useful for writing music, it was
-originally inspired by the "sound" of the 16-bit video game
-era, particularly Sega Genesis games and the FM synth side
-of the samples vs. FM divide.
+The program was originally developed in 2011-2012. Meant to
+have a "retro"-touch from the start, it was originally inspired
+by the "sound" of the 16-bit video game era, particularly
+Sega Genesis games and the FM synth side of the samples vs. FM divide.
 
-It was first called "mgensys" and then renamed "sgensys".
+The design unfolded bottom-up, experimentally, into something very
+compact and simple - which also applies to the scripting language.
+But it became clear that much, much work would be needed to make it
+truly suitable for writing music in, as opposed to merely experimenting
+with sounds. Far greater expressiveness was hoped for than was
+straightforward to arrive at.
+
+Various sketchy ideas for further development remain from this period.
+
+The program was first called "mgensys" and then renamed "sgensys".
 Two sgensys versions were released in 2012 at Gna!, with OSS
 system audio support and WAV file output support. Historical
 versions are available in the modern git repository.
 
-Various sketchy ideas for further development and
-future redesign remain from this period. 
-
 ### 2013-2014
-Addition of Linux ALSA support (2013), and some quick
-experimentation with redesigns in mind.
+The project stagnated after a time of mostly theoretical focus.
+In 2013, Linux ALSA support was added, and some quick
+experimentations with redesigns in mind remain from that year
+and 2014.
+
+Two 2014 snapshots in the version history capture the
+sketchy outline of a lexer (meant to go along with a new language with an undecided syntax),
+and before that, incomplete ideas for a more intermediate redesign of the old system.
 
 ### 2017-2019
-Extensive clean-up from Nov. 2017 to Feb. 2019,
-improving portability, fixing bugs, improving output quality,
-and restructuring code. Some minor changes and additions to
-the script language, including adding a few more wavetypes.
+The project was revived in Nov. 2017, with a mix of clean-up work and some experimentation.
+A year later, the code was cleaner and more portable, but features largely the same.
+By May 2019, a basic intermediate redesign was done.
+
+The main changes are in the scanning and parsing, but the language
+mostly remains the same. New low-level code has been spun
+off from the 2014 test lexer, making it easy to extend command-line
+options.
+
+Also notable is better audio mixing, 3 added wave types,
+and automatic downscaling of amplitude by the number of voices
+(easily added as voices were already counted).
 
 The result is a compromise between the old design and experiments,
 with a view to further changes.
 
-In Jan. 2019, project renamed to saugns and the language to SAU.
+In Jan. 2019, the project and program was renamed to saugns
+and the language to SAU (Scriptable AUdio).
