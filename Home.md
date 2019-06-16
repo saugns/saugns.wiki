@@ -3,7 +3,12 @@
 Notes in addition to what's on [the main web page](https://saugns.github.io)...
 
 ## Versions
-v0.3.1 is the first stable saugns release, marking the end of the clean-up begun in Nov. 2017. (The repository also contains some older versions under the name sgensys.)
+v0.3.2 marks the end of the clean-up work begun in Nov. 2017.
+(The repository also contains some older stable versions.)
+
+As long as the software does not have other users,
+history may keep being rebased and version numbers and tags may change.
+This will cease as soon as other people get involved (including as users).
 
 ## Documentation
 The main documentation for the saugns program is the README file,
@@ -14,7 +19,7 @@ The scripts in examples/ and devtests/ also show how various things can be done.
 ## Planning
 Several main tracks of further development have been planned
 since the project was resumed in late 2017.
-* Clean-up: Refactoring, bugfixing, etc. Initial clean-up done as of v0.3.1.
+* Clean-up: Refactoring, bugfixing, etc. Initial clean-up done as of v0.3.2.
 * Further features: Supporting noise generation. Possible additions for intermediate redesign also include a syntax for ADSR envelopes (instead of having to use several value slopes in succession).
 * New language: The current parser and generator design has limitations seen when considering adding further features. (The simplicity wouldn't scale.) A major redesign has sketchily been considered since 2012. Ideas gathered during the 2017-2019 clean-up can make for bridging the gap.
 * Interpreter and renderer: An idea that will likely fit both into intermediate and longer-term redesigning is to replace the current generator with an interpreter running a simple byte-code language, and rework the generator into a renderer for output in a simple format. (The current "program" handled by the generator is suitably simple, but different from what would be needed.) Complexity (handling of semantics) in the parser must be shifted out into later phases of handling the input if further features are to be added.
@@ -56,11 +61,11 @@ A year later, the code was cleaner and more portable, but features largely the s
 In Jan. 2019, the project and program was renamed to saugns
 and the language to SAU (Scriptable AUdio).
 
-**v0.3.1**, released in June 2019, completes the basic clean-up work.
-The biggest design change is in the scanning and parsing, new
+**v0.3.2**, released in June 2019, completes the basic clean-up work.
+The biggest single design change is in the scanning and parsing, new
 low-level code having been spun off from the 2014 test lexer.
 Unrelated to this are some basic syntax changes.
 
-Also notable is better audio mixing, 3 added wave types,
+Notable improvements include better audio mixing, 3 added wave types,
 and automatic downscaling of amplitude by the number of voices
 (easily added as voices were already counted).
