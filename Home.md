@@ -20,8 +20,8 @@ The scripts in examples/ and devtests/ also show how various things can be done.
 ## Planning
 Several main tracks of further development have been planned
 since the project was resumed in late 2017.
-* Clean-up: Refactoring, bugfixing, etc. Initial clean-up done as of v0.3.0.
-* Further features: Supporting noise generation. Possible additions for intermediate redesign also include a syntax for ADSR envelopes (instead of having to use several value ramps in succession).
+* Clean-up: Refactoring, bugfixing, basic quality improvements, minor tweaks. Initial clean-up done as of v0.3.0. Better-quality audio for square, saw, etc., wave types remain.
+* Further features: Supporting noise generation. A syntax for ADSR envelopes (instead of having to use several value ramps in succession). Abstractions for sound re-use in script after definitions.
 * New language: The current parser and generator design has limitations seen when considering adding further features. (The simplicity wouldn't scale.) A major redesign has sketchily been considered since 2012. Ideas gathered during the 2017-2019 clean-up can make for bridging the gap.
 * Interpreter and renderer: An idea that will likely fit both into intermediate and longer-term redesigning is to replace the current generator with an interpreter running a simple byte-code language, and rework the generator into a renderer for output in a simple format. (The current "program" handled by the generator is suitably simple, but different from what would be needed.) Complexity (handling of semantics) in the parser must be shifted out into later phases of handling the input if further features are to be added.
 
@@ -62,13 +62,13 @@ A year later, the code was cleaner and more portable, but features largely the s
 In Jan. 2019, the project and program was renamed to saugns
 and the language to SAU (Scriptable AUdio).
 
-**v0.3.0**, released in June 2019, completes the basic clean-up work.
+**v0.3.0**, released in July 2019, completes the basic clean-up work.
 The biggest single design change is in the scanning and parsing, new
-low-level code having been spun off from the 2014 test lexer;
-this allows evaluating strings as "files".
-Unrelated to this are some basic syntax changes.
+low-level code having been spun off from the 2014 test lexer.
+Command-line options are expanded and strings can be evaluated with "-e".
+Various syntax details have been tweaked (without changing basic capabilities).
 
-Notable improvements include better audio mixing,
+Other notable improvements include better audio mixing,
 3 added wave types, changes and additions to value ramp curves,
 and automatic downscaling of amplitude by the number of voices
 (easily added as voices were already counted).
