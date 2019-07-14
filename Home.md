@@ -1,6 +1,6 @@
 # Home
-
-Notes in addition to what's on [the main web page](https://saugns.github.io)...
+Notes in addition to what's on
+[the project web site](https://saugns.github.io).
 
 ## Versions
 v0.3.0 is the first version named saugns,
@@ -12,10 +12,16 @@ The rebasing of earlier versions ends with v0.3.0.
 From now on, tags mark the final version of work done.
 
 ## Documentation
-The main documentation for the saugns program is the README file,
-which contains a description of the scripting language.
+There's pages about [command-line usage](https://saugns.github.io/usage.html)
+and the [SAU language syntax](https://saugns.github.io/syntax.html)
+on the project web site.
 
-The scripts in examples/ and devtests/ also show how various things can be done.
+Further documentation, including a detailed, concise language reference,
+is in the README file.
+
+The scripts in examples/ also show how various things can be done.
+(Some in devtests/ also do, but others have different purposes,
+e.g. parser tests, or sketching out ideas for further development.)
 
 ## Planning
 Several main tracks of further development have been planned
