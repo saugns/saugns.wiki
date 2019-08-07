@@ -8,8 +8,8 @@ marking the end of the long-running clean-up begun in Nov. 2017.
 (The repository also contains older versions named "sgensys"
 and historical snapshot branches.)
 
-The rebasing of earlier versions ends with v0.3.0.
-From now on, tags mark the final version of work done.
+Beginning with v0.3.0, tagged versions in use are final. Re-releases
+after further changes will add an increasing letter after the version number.
 
 ## Documentation
 There's pages about [command-line usage](https://saugns.github.io/usage.html)
@@ -78,3 +78,8 @@ Other notable improvements include better audio mixing,
 3 added wave types, changes and additions to value ramp curves,
 and automatic downscaling of amplitude by the number of voices
 (easily added as voices were already counted).
+
+**v0.3.x** versions after the first continue to tweak and refine
+the syntax and program, without greatly changing audio generation
+capabilities. (New major audio features are planned to go in v0.4.x,
+and later, though preparatory and other redesign work may enter earlier.)
