@@ -11,17 +11,10 @@ and historical snapshot branches.)
 Beginning with v0.3.0, tagged versions in use are final. Re-releases
 after further changes will add an increasing letter after the version number.
 
-## Documentation
-There's pages about [command-line usage](https://saugns.github.io/usage.html)
-and the [SAU language syntax](https://saugns.github.io/syntax.html)
-on the project web site.
-
-Further documentation, including a detailed, concise language reference,
-is in the README file.
-
-The scripts in examples/ also show how various things can be done.
-(Some in devtests/ also do, but others have different purposes,
-e.g. parser tests, or sketching out ideas for further development.)
+## Scripts
+The scripts in examples/ show how various things can be done.
+Some in devtests/ also do, but others have different purposes,
+e.g. parser tests, or sketching out ideas for further development.
 
 ## Planning
 Several main tracks of further development have been planned
