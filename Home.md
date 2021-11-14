@@ -5,7 +5,7 @@ Notes in addition to what's on
 These notes can be found both on GitHub and on Codeberg.
 
 ## Versions
-The source releases use plain git tags, and the release notes are stored in the `v*` tag messages, viewable with `git show v*`. To see the full difference between tagged versions, use `git diff vOLD vNEW`. (This works no matter how extensive rebasing has been done.)
+The source releases use plain git tags, and the release notes are stored in the `v*` tag messages, each viewable with `git show v*`. To see the full difference between tagged versions, use `git diff vOLD vNEW`. (This works no matter how extensive rebasing has been done.)
 
 Unfortunately, the web UIs of GitHub, Codeberg (Gitea), and Framagit (GitLab) don't offer nearly as good diffing as the command-line `git` tool. But for the tag messages, the GitLab UI [at the Framagit mirror](https://framagit.org/sau/saugns/-/tags) straightforwardly lets you have a clean look at the messages (click a tag name to get a properly formatted display).
 
@@ -20,6 +20,11 @@ from a simpler 2011 "mgensys" starting point
 The scripts in examples/ show how various things can be done.
 Some in devtests/ also do, but others have different purposes,
 e.g. parser tests, or sketching out ideas for further development.
+
+### Dealing with upgrades
+For new versions, syntax changes that require adjusting one's own scripts
+are mentioned in the tag messages. For example, if a wave type is renamed,
+then some searching and replacing may be needed.
 
 ## Planning
 Several main tracks of further development have been planned
