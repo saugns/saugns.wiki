@@ -14,4 +14,4 @@ Audio synthesis development links and notes. For later, and to share with others
 - ["The Math behind DSF Synthesis"](https://www.verklagekasper.de/synths/dsfsynthesis/dsfsynthesis.html)
 
 ## Languages
-- ["Tunedown: a plaintext music format for humans and machines."](https://sr.ht/~gladed/tunedown/) -- Worth looking at later when considering designing someting better than my old frequencies-as-notes syntax.
+- ["Tunedown: a plaintext music format for humans and machines."](https://sr.ht/~gladed/tunedown/) -- Worth looking at later when considering designing something better than my old frequencies-as-notes syntax.
