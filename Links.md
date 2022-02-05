@@ -1,0 +1,17 @@
+# Links with notes
+Audio synthesis development links and notes. For later, and to share with others.
+
+## Algorithms
+
+### PolyBLEP implementation and comparison
+- ["Tutorial: BLEPs (using PolyBLEPs but extensible)", KVR Audio forum](https://www.kvraudio.com/forum/viewtopic.php?f=33&t=398553) -- On reasonable BLEP oscillator implementations
+- ["PolyBLEP oscillators", KVR Audio forum](https://www.kvraudio.com/forum/viewtopic.php?p=5271962#p5271962) -- Big 2013 comparison of anti-aliasing algorithm results
+
+### DPW-like wavetable oscillators
+- https://stash.reaper.fm/28384/DifferentiatedPolynomialWaveTables.pdf -- The simplest version is used with adjustments for the saugns v0.3.9 oscillator
+
+### DSF synthesis
+- ["The Math behind DSF Synthesis"](https://www.verklagekasper.de/synths/dsfsynthesis/dsfsynthesis.html)
+
+## Languages
+- ["Tunedown: a plaintext music format for humans and machines."](https://sr.ht/~gladed/tunedown/) -- Worth looking at later when considering designing someting better than my old frequencies-as-notes syntax.
