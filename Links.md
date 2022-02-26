@@ -13,5 +13,8 @@ Audio synthesis development links and notes. For later, and to share with others
 ### DSF synthesis
 - ["The Math behind DSF Synthesis"](https://www.verklagekasper.de/synths/dsfsynthesis/dsfsynthesis.html)
 
+### Effects
+- ["YM2612 "LADDER EFFECT" Suite"](https://alyjameslab.blogspot.com/2013/06/ym2612-ladder-effect-suite.html) -- Todo: Experiment with a polyBLEP version of this or similar sometime.
+
 ## Languages
 - ["Tunedown: a plaintext music format for humans and machines."](https://sr.ht/~gladed/tunedown/) -- Worth looking at later when considering designing something better than my old frequencies-as-notes syntax.
