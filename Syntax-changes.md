@@ -22,7 +22,7 @@ The first tagged version `v0.3.0` is compared to the historical `sgensys-2012040
    - Replace `s` silent time padding parameter with new, more flexible `\` subshift syntax.
    - Make `|` reset, not add, delay to add for next step to prior duration.
    - Remove special value for `t` parameter with literal `*`.
- * Add phase named constant 'G' for golden angle.
+ * Add phase named constant `G` for golden angle.
 
 ### v0.3.10b
 
