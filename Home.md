@@ -26,7 +26,7 @@ For new versions, syntax changes that require adjusting one's own scripts
 are mentioned in the tag messages. For example, if a wave type is renamed,
 then some searching and replacing may be needed.
 
-The [Syntax changes](Syntax-changes.md) page has a shorter version which
+The [Syntax changes](Syntax-changes) page has a shorter version which
 may be updated ahead of new versions being tagged.
 
 ## Planning
