@@ -22,7 +22,7 @@ Some in devtests/ also do, but others have different purposes,
 e.g. parser tests, or sketching out ideas for further development.
 
 ### Dealing with upgrades
-For new versions, syntax changes that require adjusting one's own scripts are mentioned in the tag messages and also [summarized here](https://saugns.github.io/changes.html#syntax). For example, if a wave type is renamed, then some searching and replacing may be needed.
+For new versions, SAU language changes that may require adjusting one's own scripts are mentioned in the tag messages and also [summarized here](https://saugns.github.io/changes.html#saulang). For example, if a wave type is renamed, then some searching and replacing may be needed.
 
 ## Planning
 Several main tracks of further development have been planned
