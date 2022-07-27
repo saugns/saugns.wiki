@@ -1,13 +1,13 @@
 # Home
 Notes in addition to what's on
-[the project web site](https://saugns.github.io).
+[the project web site](https://sau.frama.io).
 
-These notes can be found both on GitHub and on Codeberg.
+These notes can be found both on Codeberg and GitHub.
 
 ## Versions
 The source releases use plain git tags, and the release notes are stored in the `v*` tag messages, each viewable with `git show v*`. To see the full difference between tagged versions, use `git diff vOLD vNEW`. (This works no matter how extensive rebasing has been done.)
 
-Unfortunately, the web UIs of GitHub, Codeberg (Gitea), and Framagit (GitLab) don't offer nearly as good diffing as the command-line `git` tool. But for the tag messages, the GitLab UI [at the Framagit mirror](https://framagit.org/sau/saugns/-/tags) straightforwardly lets you have a clean look at the messages (click a tag name to get a properly formatted display).
+Unfortunately, the web UIs of Codeberg (Gitea), Framagit (GitLab), and GitHub don't offer nearly as good diffing as the command-line `git` tool. But for the tag messages, the GitLab UI [at the Framagit mirror](https://framagit.org/sau/saugns/-/tags) straightforwardly lets you have a clean look at the messages (click a tag name to get a properly formatted display).
 
 Changes have ended up curiously layered: the released v0.3.x saugns versions have a history in which changes often move down to the evolving untagged v0.2.x sgensys versions (on top of the older 2012 snapshots once released at Gna!). This may be because the old vision for "sgensys" as a simple program can still be worked towards until complexity grows and code is reorganized differently. The features and the "SAU" language are still developed quite incrementally.
 
@@ -22,7 +22,7 @@ Some in devtests/ also do, but others have different purposes,
 e.g. parser tests, or sketching out ideas for further development.
 
 ### Dealing with upgrades
-For new versions, SAU language changes that may require adjusting one's own scripts are mentioned in the tag messages and also [summarized here](https://saugns.github.io/changes.html#saulang). For example, if a wave type is renamed, then some searching and replacing may be needed.
+For new versions, SAU language changes that may require adjusting one's own scripts are mentioned in the tag messages and also [summarized here](https://sau.frama.io/changes.html#saulang). For example, if a wave type is renamed, then some searching and replacing may be needed.
 
 ## Planning
 Several main tracks of further development have been planned
